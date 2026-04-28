@@ -8,7 +8,7 @@
       "repo": "https://github.com/ponrajkumar-geek/my-apps",
       "icon": "🗂️",
       "color": "#2563eb",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "addedAt": "2026-04-28",
       "updatedAt": "2026-04-28"
     },
@@ -16,11 +16,23 @@
       "id": "homestock",
       "name": "HomeStock",
       "description": "Home inventory — categories, owners, expiry & low-stock alerts, offline-first.",
-      "url": "",
+      "url": "https://homestock-1jh.pages.dev",
       "repo": "https://github.com/ponrajkumar-geek/homestock",
       "icon": "🏠",
       "color": "#4f46e5",
       "version": "0.1.0",
+      "addedAt": "2026-04-28",
+      "updatedAt": "2026-04-28"
+    },
+    {
+      "id": "task-manager",
+      "name": "Task Manager",
+      "description": "Task management with Claude AI assistant — create, organise and chat about your tasks.",
+      "url": "https://task-manager-7xa.pages.dev",
+      "repo": "https://github.com/ponrajkumar-geek/task-manager",
+      "icon": "✅",
+      "color": "#16a34a",
+      "version": "0.3.0",
       "addedAt": "2026-04-28",
       "updatedAt": "2026-04-28"
     }

@@ -6,6 +6,13 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '0.1.2',
+    date: '2026-04-28',
+    changes: [
+      { summary: 'Add live URLs for HomeStock and Task Manager', files: ['src/data/apps.json'] },
+    ],
+  },
+  {
     version: '0.1.1',
     date: '2026-04-28',
     changes: [
