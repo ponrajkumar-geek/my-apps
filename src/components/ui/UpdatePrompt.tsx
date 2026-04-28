@@ -7,8 +7,15 @@ export function UpdatePrompt() {
   const [updateSW, setUpdateSW] = useState<((reload?: boolean) => Promise<void>) | null>(null)
 
   useEffect(() => {
-    const fn = registerSW({ onNeedRefresh() { setNeedRefresh(true) } })
+    const fn = registerSW({
+      onNeedRefresh() { setNeedRefresh(true) },
+      // poll every 60 s so all open tabs/devices pick up updates quickly
+      immediate: true,
+    })
     setUpdateSW(() => fn)
+
+    const id = setInterval(() => fn(), 60_000)
+    return () => clearInterval(id)
   }, [])
 
   if (!needRefresh) return null
@@ -23,7 +30,7 @@ export function UpdatePrompt() {
       <button onClick={() => updateSW?.(true)} className="rounded bg-white/20 px-2 py-1 font-semibold hover:bg-white/30">
         Reload
       </button>
-      <button onClick={() => setNeedRefresh(false)} className="text-white/70 hover:text-white">×</button>
+      <button onClick={() => setNeedRefresh(false)} className="text-white/70 hover:text-white" aria-label="Dismiss">×</button>
     </div>,
     document.body
   )
