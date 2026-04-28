@@ -1,0 +1,16 @@
+{
+  "apps": [
+    {
+      "id": "my-apps",
+      "name": "My Apps",
+      "description": "Personal launcher for all my web apps",
+      "url": "",
+      "repo": "https://github.com/ponrajkumar-geek/my-apps",
+      "icon": "🗂️",
+      "color": "#2563eb",
+      "version": "0.1.0",
+      "addedAt": "2026-04-28",
+      "updatedAt": "2026-04-28"
+    }
+  ]
+}
