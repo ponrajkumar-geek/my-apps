@@ -11,6 +11,18 @@
       "version": "0.1.0",
       "addedAt": "2026-04-28",
       "updatedAt": "2026-04-28"
+    },
+    {
+      "id": "homestock",
+      "name": "HomeStock",
+      "description": "Home inventory — categories, owners, expiry & low-stock alerts, offline-first.",
+      "url": "",
+      "repo": "https://github.com/ponrajkumar-geek/homestock",
+      "icon": "🏠",
+      "color": "#4f46e5",
+      "version": "0.1.0",
+      "addedAt": "2026-04-28",
+      "updatedAt": "2026-04-28"
     }
   ]
 }
